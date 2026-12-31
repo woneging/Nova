@@ -1,4 +1,12 @@
 {
   "version": "1.0.0",
-  "url": "https://github.com/woneging/Nova/releases/download/Nova/cache.zip"
+  "url": "https://github.com/woneging/Nova/releases/download/Nova/cache.zip",
+  "files": [
+    {
+      "name": "cache.zip",
+      "path": "cache.zip",
+      "url": "https://github.com/woneging/Nova/releases/download/Nova/cache.zip",
+      "size": 1.85Gb
+    }
+  ]
 }
